@@ -1,16 +1,38 @@
-## Hi there 👋
-
-<!--
-**erre-alt/erre-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```json
+{
+  "identity": {
+    "alias": "erre",
+    "age": 18,
+    "status": "online // executing in the dark"
+  },
+  "localization": {
+    "sector": "Singapore",
+    "coordinates": {
+      "lat": "1.3521° N",
+      "lng": "103.8198° E"
+    },
+    "timezone": "UTC+8"
+  },
+  "domain": "Computer Vision & Deep Neural Networks",
+  "tech_stack": {
+    "core_languages": ["Python", "C++", "CUDA"],
+    "frameworks": ["PyTorch", "TensorFlow", "ONNX", "TensorRT"],
+    "vision_libraries": ["OpenCV", "Ultralytics YOLO", "Albumentations", "Detectron2", "MediaPipe"],
+    "specializations": [
+      "Object Detection",
+      "Instance & Semantic Segmentation",
+      "Pose Estimation",
+      "Multi-Object Tracking (MOT)",
+      "Optical Character Recognition (OCR)",
+      "3D Vision & Depth Estimation",
+      "Facial Recognition",
+      "Vision-Language Models (VLMs)",
+      "Edge AI & Model Quantization"
+    ]
+  },
+  "environment": {
+    "theme": "pitch_black",
+    "os": "Linux"
+  }
+}
+```
